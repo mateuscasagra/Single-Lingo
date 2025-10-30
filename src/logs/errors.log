@@ -1,0 +1,21 @@
+[30-Oct-2025 19:31:32 UTC] PHP Warning:  Undefined variable $jsonUsuario in /Users/mateus/Desktop/SingleLingo/src/DataMapper/Usuario.php on line 16
+[30-Oct-2025 19:31:32 UTC] PHP Deprecated:  json_decode(): Passing null to parameter #1 ($json) of type string is deprecated in /Users/mateus/Desktop/SingleLingo/src/DataMapper/Usuario.php on line 16
+[30-Oct-2025 19:31:32 UTC] PHP Fatal error:  Uncaught TypeError: DataMapper\Usuario::lerUsuariosDoArquivo(): Return value must be of type array, null returned in /Users/mateus/Desktop/SingleLingo/src/DataMapper/Usuario.php:17
+Stack trace:
+#0 /Users/mateus/Desktop/SingleLingo/src/DataMapper/Usuario.php(45): DataMapper\Usuario::lerUsuariosDoArquivo()
+#1 /Users/mateus/Desktop/SingleLingo/index.php(14): DataMapper\Usuario->insert(Array)
+#2 {main}
+  thrown in /Users/mateus/Desktop/SingleLingo/src/DataMapper/Usuario.php on line 17
+[30-Oct-2025 19:39:27 UTC] PHP Fatal error:  Uncaught Exception: Usuario já cadastrado in /Users/mateus/Desktop/SingleLingo/src/DataMapper/Usuario.php:47
+Stack trace:
+#0 /Users/mateus/Desktop/SingleLingo/index.php(14): DataMapper\Usuario->insert(Array)
+#1 {main}
+  thrown in /Users/mateus/Desktop/SingleLingo/src/DataMapper/Usuario.php on line 47
+[30-Oct-2025 20:20:12 UTC] [CLI ERROR] Campos obrigatórios: --nome --telefone --senha
+[30-Oct-2025 20:20:31 UTC] [CLI ERROR] Campos obrigatórios: --nome --telefone --senha
+[30-Oct-2025 20:20:37 UTC] [CLI ERROR] Campos obrigatórios: --nome --telefone --senha
+[30-Oct-2025 20:20:53 UTC] [CLI ERROR] Usuario já cadastrado
+[30-Oct-2025 20:22:06 UTC] [USER.LOGGED_IN] {"telefone":"41984953092"}
+[30-Oct-2025 20:22:39 UTC] [EXERCISE.ANSWERED] {"telefone":"41984953092","idioma":"en","prompt":"Translate 'Ol\u00e1'","user":"Hello","expected":"Hello","correct":true}
+[30-Oct-2025 20:22:43 UTC] [EXERCISE.ANSWERED] {"telefone":"41984953092","idioma":"en","prompt":"Translate 'Obrigado'","user":"Thanks","expected":"Thank you","correct":false}
+[30-Oct-2025 20:22:43 UTC] [LESSON.COMPLETED] {"telefone":"41984953092","idioma":"en","total":2,"score":1}

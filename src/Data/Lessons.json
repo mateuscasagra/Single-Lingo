@@ -1,0 +1,14 @@
+{
+  "en": [
+    { "prompt": "Translate 'Olá'", "answer": "Hello" },
+    { "prompt": "Translate 'Obrigado'", "answer": "Thank you" }
+  ],
+  "es": [
+    { "prompt": "Traduce 'Hola'", "answer": "Hola" },
+    { "prompt": "Traduce 'Gracias'", "answer": "Gracias" }
+  ],
+  "pt": [
+    { "prompt": "Traduza 'Hello'", "answer": "Olá" },
+    { "prompt": "Traduza 'Thank you'", "answer": "Obrigado" }
+  ]
+}
